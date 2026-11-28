@@ -1,0 +1,1 @@
+{"description":"A free scam detector and time-waster: paste a suspicious message, see the red flags, and send a reply that keeps scammers busy.","license":"MIT","name":"scam-shield","scripts":{"test":"node --test test/scamshield.test.mjs"},"type":"module","version":"1.0.0"}

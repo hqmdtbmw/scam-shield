@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scam Shield: check a suspicious message</title>
+  <meta name="description" content="Paste a suspicious message, see the red flags and what to do next. Free, private, nothing leaves your browser.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-head">
+    <h1>Scam Shield</h1>
+    <p class="tagline">Paste a suspicious message. See the red flags. Know what to do next.</p>
+    <p class="muted">Free, no account, nothing you paste ever leaves your browser. The check runs on your device.</p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="check-heading">
+      <h2 id="check-heading">Check a message</h2>
+      <p>Paste the message exactly as it arrived, a text, a WhatsApp message, an email, anything.</p>
+      <label for="message">The message</label>
+      <textarea id="message" rows="5" placeholder="Paste the suspicious message here..."></textarea>
+      <label class="check-row">
+        <input type="checkbox" id="unknown-sender">
+        I do not know the sender
+      </label>
+      <div class="button-row">
+        <button type="button" id="check-button">Check it</button>
+        <button type="button" id="clear-button" class="secondary">Clear</button>
+        <button type="button" id="try-example" class="link-button">Try an example scam message</button>
+      </div>
+      <div id="result" class="result" hidden></div>
+    </section>
+
+    <section class="card" aria-labelledby="scams-heading">
+      <h2 id="scams-heading">The scams people actually meet</h2>
+      <p>Learn the shape of each one, so you spot the next one before it costs you anything.</p>
+      <div id="scam-list" class="scam-list"></div>
+    </section>
+
+    <section class="card" aria-labelledby="waster-heading">
+      <h2 id="waster-heading">Waste their time</h2>
+      <p>Every minute a scammer spends on you is a minute they do not spend on someone's grandmother. Pick the kind of scam, copy a slow, confused reply, and keep them talking. Never send money, codes or real details, and stop the moment they get angry or threatening.</p>
+      <label for="waster-kind">What kind of scam is it?</label>
+      <select id="waster-kind"></select>
+      <div class="button-row">
+        <button type="button" id="waster-button">Give me replies</button>
+      </div>
+      <ol id="waster-replies" class="replies"></ol>
+    </section>
+
+    <section class="card" aria-labelledby="quiz-heading">
+      <h2 id="quiz-heading">Practice spotting them</h2>
+      <p>Eight messages from a normal inbox. Some are scams, some are fine. See how many you get right.</p>
+      <p class="muted"><span id="quiz-count"></span> &middot; <span id="quiz-score"></span></p>
+      <blockquote id="quiz-message" class="quiz-message"></blockquote>
+      <div class="button-row">
+        <button type="button" id="quiz-scam">This is a scam</button>
+        <button type="button" id="quiz-ok" class="secondary">This looks fine</button>
+        <button type="button" id="quiz-next" class="secondary" hidden>Next message</button>
+      </div>
+      <div id="quiz-feedback" class="quiz-feedback" hidden></div>
+    </section>
+
+    <section class="card" aria-labelledby="report-heading">
+      <h2 id="report-heading">If you already replied or paid</h2>
+      <ol>
+        <li>Call your bank now and tell them exactly what happened. Ask them to block the card or account.</li>
+        <li>Change the passwords of any account that shares the password you gave away.</li>
+        <li>Report the number in the app it came from, and tell someone you trust what happened. It happens to careful people too.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="page-foot">
+    <p class="muted">Scam Shield is a guide, not a guarantee. A clean score does not mean a message is safe, and a high score does not prove it is a scam. When in doubt, check through a channel you trust, not through the message itself.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
